@@ -7261,7 +7261,7 @@
       {
         "name": "Bhujerba",
         "access_rules": [
-          "aero('bhu_aero')"
+          "^$bhujerba"
         ],
         "sections": [
           {
