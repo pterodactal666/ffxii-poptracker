@@ -1,8 +1,8 @@
-from collections import Counter
 import glob
 import os
-import sys
 import re
+import sys
+from collections import Counter
 from typing import Any
 
 import dotenv
@@ -14,13 +14,14 @@ else:
     raise EnvironmentError("AP_PATH environment variable is not set")
 
 import ModuleUpdate
+
 ModuleUpdate.requirements_files.add(os.path.join(os.path.dirname(__file__), "requirements.txt"))
 # ModuleUpdate.update()
 
-import jsoncomment
 import from_lambda
+import jsoncomment
 import lua_tools
-from rule_builder.rules import Rule, And, Or, Has, CanReachRegion, True_, False_
+from rule_builder.rules import And, CanReachRegion, False_, Has, Or, Rule, True_
 
 json = jsoncomment.JsonComment()
 

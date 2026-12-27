@@ -442,74 +442,74 @@
     {
         "name": "Feather of the Flock",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "feather_of_the_flock"
     },
     {
         "name": "Kupo Nuts",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "kupo_nuts"
     },
     {
         "name": "Progressive Trial Unlock",
         "type": "consumable",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "prog_trial_unlock",
         "max_quantity": 10
     },
     {
         "name": "Gysahl Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "gysahl_greens"
     },
     {
         "name": "Krakka Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "krakka_greens"
     },
     {
         "name": "Tantal Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "tantal_greens"
     },
     {
         "name": "Pahsana Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "pahsana_greens"
     },
     {
         "name": "Curiel Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "curiel_greens"
     },
     {
         "name": "Mimett Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "mimett_greens"
     },
     {
         "name": "Reagan Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "reagan_greens"
     },
     {
         "name": "Sylkis Greens",
         "type": "toggle",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "sylkis_greens"
     },
     {
         "name": "Hunt Club Trophies",
         "type": "consumable",
-        "img": "images/items/debug.png", //TODO: Provide actual image
+        "img": "images/items/debug.png",
         "codes": "hunt_club_trophies",
         "max_quantity": 29
     }

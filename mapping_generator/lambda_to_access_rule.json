@@ -8,10 +8,10 @@
         "And(CanReachRegion(Stilshrine of Miriam), Has(Dawn Shard))": "^$paramina_rift,dawn_shard",
         "And(CanReachRegion(Tchita Uplands), Has(Rusted Scrap of Armor))": "^$tchita_uplands,rusted_scrap_of_armor",
         "And(Has(Ageworn Key), CanReachRegion(Sochen Cave Palace Middle))": "ageworn_key,^$archades",
-        "And(Has(Black Orb, count=3), Or(Has(Sword of Kings), Has(Treaty-Blade)), AtLeastRule(Has(Dawn Shard), Has(Goddess's Magicite), Has(Manufacted Nethicite)))": "^$cid2",
+        "And(Has(Black Orb, count=3), Or(Has(Sword of Kings), Has(Treaty-Blade)), AtLeast(Has(Dawn Shard), Has(Goddess's Magicite), Has(Manufacted Nethicite)))": "^$cid2",
         "And(Has(Broken Key), CanReachRegion(Garamsythe Waterway))": "broken_key",
         "And(Has(Cactus Flower), Has(Defeat Vossler))": "cactus_flower,^$defeat_vossler",
-        "And(Has(Cactus Flower), Has(Feather of the Flock), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall))": "cactus_flower,feather_of_the_flock,clan_primer",
+        "And(Has(Cactus Flower), Has(Feather of the Flock), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall), Has(Defeat Vossler))": "cactus_flower,feather_of_the_flock,clan_primer,^$defeat_vossler",
         "And(Has(Clan Primer), CanReachRegion(Barheim Passage Story), Has(Tube Fuse))": "clan_primer,crescent_stone,tube_fuse",
         "And(Has(Clan Primer), CanReachRegion(Lhusu Mines))": "clan_primer,^$bhujerba",
         "And(Has(Clan Primer), CanReachRegion(Nam-Yensa Sandsea Belito))": "clan_primer,^$sandseas, rainstone",
@@ -29,6 +29,7 @@
         "And(Has(Defeat Vossler), Has(Dawn Shard))": "^$defeat_vossler,dawn_shard",
         "And(Has(Errmonea Leaf), CanReachRegion(Ozmone Plain))": "errmonea_leaf,$ozmone_plain",
         "And(Has(Feather of the Flock), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall))": "feather_of_the_flock,clan_primer",
+        "And(Has(Feather of the Flock), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall), CanReachRegion(Eruyt Village))": "feather_of_the_flock,clan_primer,$ozmone_plain",
         "And(Has(Hunt, count=45), HasCategoryRule(Esper, 13), Has(HuntClubKill, count=30), Has(Soul Ward Key), Has(Ageworn Key))": "$hunts_defeated|45,$espers_controlled|13,$hunt_club_kills|30,soul_ward_key,ageworn_key",
         "And(Has(Medallion of Bravery), Has(Lusterless Medallion))": "med_bravery,med_lusterless",
         "And(Has(Medallion of Bravery), Has(Lusterless Medallion), CanReachRegion(Necrohol of Nabudis))": "med_bravery,med_lusterless,^$tchita_uplands",
@@ -119,13 +120,14 @@
         "True_()": ""
     },
     "inactive": {
+        "And(Has(Black Orb, count=3), Or(Has(Sword of Kings), Has(Treaty-Blade)), AtLeastRule(Has(Dawn Shard), Has(Goddess's Magicite), Has(Manufacted Nethicite)))": "^$cid2",
+        "And(Has(Cactus Flower), Has(Feather of the Flock), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall))": "cactus_flower,feather_of_the_flock,clan_primer",
         "lambda state, player: state.can_reach_region('Giruvegan', player)": "belias,^$paramina_rift",
         "lambda state, player: state.can_reach_region('Golmore Jungle E', player)": "^$paramina_rift",
         "lambda state, player: state.can_reach_region('Golmore Jungle S', player) and state.has(\"Rabbit's Tail\", player)": "^$paramina_rift,rabbit_tail",
         "lambda state, player: state.can_reach_region('Great Crystal', player)": "belias,^$paramina_rift",
         "lambda state, player: state.can_reach_region('Henne Mines', player)": "$henne_mines",
         "lambda state, player: state.can_reach_region('Lhusu Mines', player)": "$aero|bhu_aero",
-        "lambda state, player: state.can_reach_region('Mosphoran Highwaste', player)": "^$tchita_uplands",
         "lambda state, player: state.can_reach_region('Nabreus Deadlands', player)": "^$tchita_uplands",
         "lambda state, player: state.can_reach_region('Nabreus Deadlands', player) and state.can_reach_region('Archades', player)": "^$tchita_uplands,^$archades",
         "lambda state, player: state.can_reach_region('Nalbina Dungeon', player)": "crescent_stone",
@@ -217,9 +219,9 @@
         "lambda state, player: state.has('Viera Rucksack', player) and state.has('Dragon Scale', player) and state.can_reach_region('Balfonheim', player)": "viera_rucksack,dragon_scale,^$tchita_uplands"
     },
     "needed": {
-        "And(Has(Ann's Letter), CanReachRegion(Rabanastre <-> Nalbina Skyferry), CanReachRegion(Rabanastre <-> Bhujerba Skyferry), CanReachRegion(Rabanastre <-> Archades Skyferry), CanReachRegion(Nalbina <-> Archades Skyferry), CanReachRegion(Nalbina <-> Balfonheim Skyferry), CanReachRegion(Bhujerba <-> Balfonheim Skyferry), CanReachRegion(Archades <-> Balfonheim Skyferry))": null,
+        "And(Has(Ann's Letter), CanReachRegion(Rabanastre <-> Nalbina Skyferry), CanReachRegion(Rabanastre <-> Bhujerba Skyferry), CanReachRegion(Rabanastre <-> Archades Skyferry), CanReachRegion(Nalbina <-> Archades Skyferry), CanReachRegion(Nalbina <-> Balfonheim Skyferry), CanReachRegion(Bhujerba <-> Balfonheim Skyferry), CanReachRegion(Archades <-> Balfonheim Skyferry))": "anns_letter,$aeroNoStrahl|rab_aero,$aeroNoStrahl|nal_aero,$aeroNoStrahl|bhu_aero,$aeroNoStrahl|arc_aero,$aeroNoStrahl|bal_aero",
         "And(Has(Dragon Scale), CanReachRegion(Balfonheim))": null,
-        "And(Has(Feather of the Flock), CanReachRegion(Clan Hall), CanReachRegion(Rabanastre), CanReachRegion(Jahara), Has(Gift of the Great-chief), CanReachRegion(Balfonheim), CanReachRegion(Dalmasca Estersand), Has(Cactus Flower), CanReachRegion(Eruyt Village), CanReachRegion(Archades), CanReachRegion(Old Archades), Has(Sandalwood Chop))": null,
+        "And(Has(Feather of the Flock), CanReachRegion(Clan Hall), CanReachRegion(Rabanastre), CanReachRegion(Jahara), Has(Gift of the Great-chief), CanReachRegion(Balfonheim), CanReachRegion(Dalmasca Estersand), Has(Cactus Flower), CanReachRegion(Eruyt Village), CanReachRegion(Archades), CanReachRegion(Old Archades), Has(Sandalwood Chop), Has(Defeat Vossler))": null,
         "And(Has(Feather of the Flock), Has(Gift of the Great-chief), CanReachRegion(Giza Plains Dry), CanReachRegion(Clan Hall))": null,
         "And(Has(Progressive Trial Unlock, count=10), Has(Zeromus))": null,
         "And(Has(Shelled Trophy), Has(HuntClubStart), HasTraitRule(Trophy, 1))": null,
@@ -231,6 +233,7 @@
         "And(Has(Shelled Trophy), Has(HuntClubStart), HasTraitRule(Trophy, 30))": null,
         "And(Has(Shelled Trophy), Has(HuntClubStart), HasTraitRule(Trophy, 5))": null,
         "And(Or(Has(Medallion of Bravery), Has(Medallion of Love)), Has(Lusterless Medallion))": null,
+        "Has(HenneChocobo)": null,
         "Has(Jovy, count=5)": null,
         "Has(Progressive Trial Unlock, count=2)": null,
         "Has(Progressive Trial Unlock, count=3)": null,
@@ -239,8 +242,7 @@
         "Has(Progressive Trial Unlock, count=6)": null,
         "Has(Progressive Trial Unlock, count=7)": null,
         "Has(Progressive Trial Unlock, count=8)": null,
-        "Has(Progressive Trial Unlock, count=9)": null,
-        "Or(Has(Tantal Greens), And(Or(Has(Gysahl Greens), Has(Krakka Greens)), Has(Rainstone)), And(Has(Pahsana Greens), Has(Lente's Tear)), And(CanReachRegion(Mosphoran Highwaste), Has(Sylkis Greens), Has(Rainstone)))": null
+        "Has(Progressive Trial Unlock, count=9)": null
     },
     "needed_partials": {
         "CanReachRegion(Archades <-> Balfonheim Skyferry)": null,
@@ -256,9 +258,9 @@
         "CanReachRegion(Rabanastre <-> Nalbina Skyferry)": null,
         "CanReachRegion(Rabanastre)": null,
         "Has(Gift of the Great-chief)": null,
+        "Has(HenneChocobo)": null,
         "Has(Jovy, count=5)": null,
         "Has(Jovy, count={COUNT})": null,
-        "Has(Kupo Nuts)": null,
         "Has(Progressive Trial Unlock)": null,
         "Has(Progressive Trial Unlock, count=10)": null,
         "Has(Progressive Trial Unlock, count=2)": null,
@@ -278,8 +280,7 @@
         "HasTraitRule(Trophy, 25)": null,
         "HasTraitRule(Trophy, 30)": null,
         "HasTraitRule(Trophy, 5)": null,
-        "Or(Has(Medallion of Bravery), Has(Medallion of Love))": null,
-        "Or(Has(Tantal Greens), And(Or(Has(Gysahl Greens), Has(Krakka Greens)), Has(Rainstone)), And(Has(Pahsana Greens), Has(Lente's Tear)), And(CanReachRegion(Mosphoran Highwaste), Has(Sylkis Greens), Has(Rainstone)))": null
+        "Or(Has(Medallion of Bravery), Has(Medallion of Love))": null
     },
     "partials": {
         "CanReachRegion(Archades)": "$archades",
@@ -315,6 +316,7 @@
         "Has(Hunt, count={COUNT})": "$hunts_defeated|{COUNT}",
         "Has(HuntClubKill, count={COUNT})": "$hunt_club_kills|{COUNT}",
         "Has(HuntClubStart)": "^$hunt_club_start",
+        "Has(Kupo Nuts)": "kupo_nuts",
         "Has(Pinewood Chop, count=28)": "$has_n_chops|28",
         "HasCategoryRule(Esper, 1)": "$espers_controlled|1",
         "HasCategoryRule(Esper, 13)": "$espers_controlled|13",

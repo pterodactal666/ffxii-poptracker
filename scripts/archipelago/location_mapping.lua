@@ -2333,7 +2333,7 @@ return {
 	[2530] = {"@Main/Mosphoran Highwaste Upper/Babbling Vale Treasure 1"},
 	[2531] = {"@Main/Mosphoran Highwaste/Babbling Vale Treasure 2"},
 	[2532] = {"@Main/Mosphoran Highwaste/Babbling Vale Treasure 3"},
-	[2533] = {"@Main/Mosphoran Highwaste/Babbling Vale Treasure 4"},
+	[2533] = {"@Main/Mosphoran Highwaste Upper/Babbling Vale Treasure 4"},
 	[2534] = {"@Main/Zertinan Caverns Center/Sandfalls Treasure 1"},
 	[2535] = {"@Main/Zertinan Caverns N/Sandfalls Treasure 2"},
 	[2536] = {"@Main/Zertinan Caverns Center/Sandfalls Treasure 3"},
